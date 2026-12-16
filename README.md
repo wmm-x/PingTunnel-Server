@@ -25,11 +25,11 @@ Android app : [Ping Tunnel – VPN over ICMP](https://play.google.com/store/apps
 Run this command to install PingTunnel server:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/HexaSoftwareDev/PingTunnel-Server/main/installer.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/wmm-x/PingTunnel-Server/main/installer.sh | sudo bash
 ```
 if install command not working use this instead:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/HexaSoftwareDev/PingTunnel-Server/main/installer.sh -o installer.sh
+curl -fsSL https://raw.githubusercontent.com/wmm-x/PingTunnel-Server/main/installer.sh -o installer.sh
 
 sudo bash installer.sh
 ```
