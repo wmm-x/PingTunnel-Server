@@ -3,7 +3,7 @@
 set -e
 
 # Fixed PingTunnel version
-VERSION="2.8"
+VERSION="3.1"
 
 # Detect OS
 get_os() {
