@@ -3,7 +3,7 @@
 set -e
 
 # Fixed PingTunnel version
-VERSION="3.1"
+VERSION="3.0"
 
 # Detect OS
 get_os() {
@@ -104,7 +104,7 @@ Wants=network-online.target
 [Service]
 Type=simple
 WorkingDirectory=/opt/pingtunnel
-ExecStart=/opt/pingtunnel/pingtunnel -type server -key ${PINGTUNNEL_KEY}
+ExecStart=/opt/pingtunnel/pingtunnel -type server -password ${PINGTUNNEL_KEY}
 Restart=on-failure
 RestartSec=5
 LimitNOFILE=65535
