@@ -3,7 +3,7 @@
 set -e
 
 # Fixed PingTunnel version
-VERSION="3.0"
+VERSION="2.9"
 
 # Detect OS
 get_os() {
@@ -53,7 +53,7 @@ install_pingtunnel() {
     ARCH=$(get_arch)
 
     FILE="pingtunnel_${OS}_${ARCH}.zip"
-    URL="https://github.com/esrrhs/pingtunnel/releases/download/${VERSION}/${FILE}"
+    URL="https://github.com/buvta/pingtunnel/releases/download/${VERSION}/${FILE}"
 
     echo "--------------------------------"
     echo "Installing PingTunnel v${VERSION}"
